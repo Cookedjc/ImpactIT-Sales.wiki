@@ -1,7 +1,7 @@
 Most books about software development focus on the mechanics of building great products. They explore agile rituals, UX patterns, delivery pipelines, and development practices. But in my career selling complex enterprise solutions — particularly into banking, healthcare, and government agencies — I learned a lesson that product teams rarely hear:
 
-Great software often is never purchased
-Sellable software is budgeted for and adopted
+Great software often is never bought
+Sellable software is justified, budgeted for, reviewed extensively for fit for purpose, reviewed for policy, tested, and adopted
 
 Sellable software isn’t just about features, interfaces, or velocity. It’s about credibility. It’s about trust. It’s about whether a buyer can defend choosing you in front of their CISO, their risk committee, their procurement department, their compliance auditors, and their leadership team. In regulated industries, a buyer isn’t making a purchase — they are making a career bet.
 
