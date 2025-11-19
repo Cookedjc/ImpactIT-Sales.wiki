@@ -60,56 +60,50 @@ Product is a revenue function — not just a delivery function.
 
 Provide real-world examples of how strong SDLC, SSDF, pricing, and documentation deliver success.
 
-Subsections
+## Subsections
 
 Banking success narrative
-
 Government acquisition success
-
 Healthcare compliance adoption
 
-Examples
+## Examples
 
 Mini case study format
-
 Before/after compliance posture diagram
 
-21. Case Studies: When Great Products Failed Procurement
-Purpose
+# 21. Case Studies: When Great Products Failed Procurement
+
+## Purpose
 
 Show the consequences of ignoring compliance, documentation, and pricing clarity.
 
-Subsections
+## Subsections
 
 The product that failed security review
-
 The product that broke an ATO
-
 The SaaS pricing model procurement rejected
 
-Takeaways
+## Takeaways
 
 Warnings and patterns to avoid.
 
-22. Templates, Frameworks & Workbooks
-Purpose
+# 22. Templates, Frameworks & Workbooks
+
+## Purpose
 
 Provide practical tools the reader can directly use.
 
 Includes
 
 PRD for regulated industries
-
 SDLC/SSDF executive summary templates
-
 Pricing matrices (SaaS, license, hosting, ESCOW)
-
 Paid POC success framework
-
 Procurement defense toolkit
 
-23. Conclusion
-Purpose
+# 23. Conclusion
 
-Reinforce the philosophy:
+## Purpose
+
+## Reinforce the philosophy:
 Build products people want — and products people can sell.
