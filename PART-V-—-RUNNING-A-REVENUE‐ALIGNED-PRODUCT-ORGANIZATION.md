@@ -47,8 +47,8 @@ Feedback Loops from Risk, Audit & Compliance
 
 ## Examples
 
-Deal influence scorecard
-Product–Sales weekly sync template
+
+Product–Sales weekly sync template  
 
 Takeaways
 
