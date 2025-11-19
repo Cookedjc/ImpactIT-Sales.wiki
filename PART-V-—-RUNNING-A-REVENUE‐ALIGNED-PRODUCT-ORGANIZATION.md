@@ -27,41 +27,36 @@ Automated evidence pipeline diagram
 
 Security supports velocity when built into culture.
 
-# 19. The Revenue-Driven Product Operating Model
-# Purpose
+# 19. The Revenue-Driven Product Operating Model# 
 
+## Purpose
 Create a repeatable operating model where product decisions directly influence revenue outcomes.
 
-Key Teaching Points
+## Key Teaching Points
 
 PM must operate with commercial awareness
-
 Metrics shift from adoption → approval → renewal → expansion
-
 Cross-functional intelligence loops drive alignment
 
-Subsections
+## Subsections
 
 Opportunity Scoring Framework
-
 Commercial-Aware Backlog Management
-
 Product–Sales Operating Rhythms
-
 Feedback Loops from Risk, Audit & Compliance
 
-Examples
+## Examples
 
 Deal influence scorecard
-
 Product–Sales weekly sync template
 
 Takeaways
 
 Product is a revenue function — not just a delivery function.
 
-20. Case Studies: Products That Won in Regulated Industries
-Purpose
+# 20. Case Studies: Products That Won in Regulated Industries
+
+## Purpose
 
 Provide real-world examples of how strong SDLC, SSDF, pricing, and documentation deliver success.
 
