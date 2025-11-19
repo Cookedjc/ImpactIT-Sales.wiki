@@ -1,7 +1,7 @@
 # 1. Why Products Fail Even When the Technology Is Brilliant
 
 ## Purpose of the Chapter
-To show product leaders that failure in regulated industries is rarely technical. Failure is almost always commercial, political, compliance-driven, or documentation-driven — and entirely predictable.
+To show product leaders that failure in regulated industries is rarely technical. Failure is almost always commercial, political, compliance-driven, or documentation-driven and entirely predictable, and avoidable.
 
 ## Key Teaching Points
 Regulated industries don't buy innovation; they buy risk reduction.
@@ -49,7 +49,7 @@ Documentation is part of the product.
 # 2. How Enterprise and Regulated Buyers Actually Make Decisions
 
 ## Purpose of the Chapter
-Explain the internal politics, risk structures, and approval layers of banking, healthcare, and government buyers — and why you must design products with these dynamics in mind.
+Explain the internal politics, risk structures, and approval layers of banking, healthcare, and government buyers and why you must design products with these dynamics in mind.
 
 ## Key Teaching Points
 The buyer is rarely the user.
