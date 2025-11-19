@@ -1,39 +1,34 @@
 Culture, Process, Security, Documentation & Cross-Functional Rhythm
-18. Operationalizing Security, Compliance & Documentation Without Slowing Down
-Purpose
 
+# 18. Operationalizing Security, Compliance & Documentation Without Slowing Down
+
+## Purpose
 Show leaders how to embed secure SDLC/SSDF practices into agile workflows without creating bottlenecks.
 
-Key Teaching Points
+## Key Teaching Points
 
 Security and velocity are compatible
-
 Automation is essential
-
 Documentation is a process, not an afterthought
 
-Subsections
+## Subsections
 
 Embedding SSDF Practices in Agile Sprints
-
 Automated Evidence Generation
-
 Risk-Based Backlog Prioritization
-
 Building a DevSecOps Culture
 
-Examples
+## Examples
 
 Secure sprint template
-
 Automated evidence pipeline diagram
 
-Takeaways
+## Takeaways
 
 Security supports velocity when built into culture.
 
-19. The Revenue-Driven Product Operating Model
-Purpose
+# 19. The Revenue-Driven Product Operating Model
+# Purpose
 
 Create a repeatable operating model where product decisions directly influence revenue outcomes.
 
