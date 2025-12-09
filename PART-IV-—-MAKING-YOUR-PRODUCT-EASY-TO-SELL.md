@@ -17,6 +17,15 @@ The Core Deliverables Sales Needs
 Compliance Summaries for Sales Conversations
 Messaging Frameworks for Regulated Industries
 How to Equip Sales for Security Reviews
+Security Artifacts for Sales & Procurement Packs
+> Procurement teams increasingly require a package of security artifacts, many of which are explicitly referenced in the CIS Secure-by-Design Assessment Guide, including:
+> secure configuration guides,
+> vulnerability remediation SLAs,
+> update quality assurance documentation,
+> disclosure and support policies,
+> dependency and third-party component inventories .
+Providing these materials as pre-built sales collateral removes friction and accelerates approvals.
+
 
 ## Examples
 
@@ -45,6 +54,13 @@ Understanding Procurement Review Cycles
 Vendor Risk Management Explained
 Security Questionnaires and What They’re Really Asking
 How to Design for Procure-ability
+Mapping Product Practices to Recognized Security Frameworks
+> To help procurement teams evaluate vendor maturity, product leaders should map internal SDLC and security practices to recognized frameworks such as:
+> CIS Secure-by-Design categories (Governance, Development, Build & Deployment, Documentation),
+> NIST SSDF, and
+> industry-specific regulatory controls.
+> The CIS Secure-by-Design Guide emphasizes that customers use these frameworks to standardize vendor comparisons and assess whether the software producer demonstrates accountability for secure development outcomes .
+
 
 ## Examples
 
@@ -66,6 +82,9 @@ Help PMs stop making roadmap promises that harm deals.
 Roadmaps must consider audit cycles, regulatory deadlines, and procurement gates
 Overpromising kills trust
 Compliance-first prioritization is required
+Security Maturity Roadmaps for Buyers
+> Product roadmaps should include explicit milestones for improving security and compliance posture—such as SSDF alignment, SBOM automation, secure update enhancements, and configuration baseline improvements.
+> The CIS Secure-by-Design Guide encourages vendors to articulate planned improvements in secure-by-design maturity, giving buyers confidence in long-term partnership viability .
 
 ## Subsections
 
