@@ -132,6 +132,15 @@ Compliance-Driven UX Decisions
 Enterprise Features That Enable Buying
 Why Auditability Is a UX Requirement
 Building Configurable Controls for Compliance Teams
+Compliance-Centric Feature Expectations
+> Features that drive enterprise purchasing decisions increasingly intersect with security compliance.
+> Customers expect capabilities such as:
+> exportable logs,
+> forensic support,
+> cryptographic configuration transparency,
+> automated updates/patching, and
+> clear dependency and component inventories (SBOM/CBOM).
+> These align with the Secure-by-Design outcomes described in the CIS Assessment Guide, which encourages vendors to build features that directly support customer auditability and incident response needs .
 
 ## Examples / Diagrams
 
