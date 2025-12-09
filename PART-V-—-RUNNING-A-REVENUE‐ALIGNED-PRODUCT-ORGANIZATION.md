@@ -10,6 +10,9 @@ Show leaders how to embed secure SDLC/SSDF practices into agile workflows withou
 Security and velocity are compatible
 Automation is essential
 Documentation is a process, not an afterthought
+Embed Secure-by-Design Controls Into Engineering Culture
+> Operational excellence requires ongoing governance to ensure that secure coding, dependency management, vulnerability remediation, and build pipeline assurance are part of daily work—not episodic tasks.
+> The CIS Secure-by-Design Guide outlines foundational controls such as continuous developer training, automated security testing, build artifact attestation, and remediation policy enforcement that should be formalized in engineering practices .
 
 ## Subsections
 
@@ -44,6 +47,14 @@ Opportunity Scoring Framework
 Commercial-Aware Backlog Management
 Product–Sales Operating Rhythms
 Feedback Loops from Risk, Audit & Compliance
+Security Evidence as a Measurable Product KPI
+> Add a new performance dimension: Security Evidence Readiness.
+> This includes:
+> SBOM freshness,
+> vulnerability remediation SLA adherence,
+> artifact completeness for procurement,
+> automated build pipeline attestations.
+> These align with the maturity indicators suggested in the CIS Secure-by-Design Assessment Guide, which encourage measurable and externally verifiable security progress .
 
 ## Examples
 
@@ -60,11 +71,16 @@ Product is a revenue function — not just a delivery function.
 
 Provide real-world examples of how strong SDLC, SSDF, pricing, and documentation deliver success.
 
+Case Study Enhancement: Secure-by-Design as a Market Differentiator
+Case studies should highlight how vendors who provided secure-by-design artifacts—such as configuration guides, update pathways, SBOMs, dependency transparency, and vulnerability management evidence—won deals over competitors who lacked them.
+The CIS Secure-by-Design Guide repeatedly emphasizes that customers select vendors who demonstrate accountability, transparency, and verifiable practices—not those with the most features .
+
 ## Subsections
 
 Banking success narrative
 Government acquisition success
 Healthcare compliance adoption
+
 
 ## Examples
 
