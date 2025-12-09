@@ -73,6 +73,9 @@ When to Require a Paid POC
 Structuring Deliverables, Exit Criteria & Timelines
 Compliance Testing Inside a POC
 Turning a POC into Expansion Pipeline
+Security Validation as Part of the POC
+> A strong POC structure should include checkpoints validating secure-by-default behavior, including least-privilege role configurations, secure update mechanisms, and configuration hardening.
+> The CIS Secure-by-Design Guide notes that demonstrating secure defaults and configuration integrity early in evaluation significantly improves customer confidence and reduces risk objections during procurement .
 
 ## Examples
 
@@ -101,6 +104,13 @@ Hosting Models Regulated Buyers Expect
 Cost Drivers (Storage, HA, DR, Isolation)
 How to Present Hosting Costs to Procurement
 Scaling Policies & Predictable TCO
+Secure Hosting Obligations
+> Hosting discussions should incorporate the customer’s expectation for:
+> alignment with CIS Benchmarks,
+> exportable logs for SOC and MDR partners,
+> transparent patching/maintenance SLAs, and
+> validated isolation controls.
+> These align with the CIS Secure-by-Design Assessment Criteria, which highlight the need for customers to independently assess the security of vendor-hosted environments and understand shared responsibility divisions .
 
 ## Examples
 
@@ -129,6 +139,9 @@ What ESCOW Includes (and Excludes)
 How to Price ESCOW Responsibly
 When ESCOW Is Mandatory for Regulated Buyers
 Using ESCOW to Accelerate Time-to-Value
+Secure Integration Requirements
+> ESCOW should include not only functional integration work, but also mandatory secure configuration tasks, dependency assessments, and documentation of integration-specific security controls.
+> As emphasized in the CIS Secure-by-Design Guide, secure integration is part of the vendor’s accountability to ensure customers start with hardened, validated configurations—not the default least-secure state .
 
 ## Examples
 
