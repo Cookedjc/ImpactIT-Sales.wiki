@@ -14,19 +14,21 @@ Product teams underestimate how often SDLC gaps kill deals
 
 ## Subsections
 
-Why SDLC Maturity Now Appears in RFPs
-How Regulated Buyers Assess SDLC Risk
-What an Enterprise-Grade SDLC Looks Like
-Artifacts Product Must Produce (security plans, review logs, release notes)
-Integrating SDLC Into Sales Collateral
+* Why SDLC Maturity Now Appears in RFPs
+* How Regulated Buyers Assess SDLC Risk
+* What an Enterprise-Grade SDLC Looks Like
+* Artifacts Product Must Produce (security plans, review logs, release notes)
+* Integrating SDLC Into Sales Collateral
+
 SDLC as Customer-Facing Evidence
+
 Enterprise and government buyers expect SDLC maturity to be demonstrated with auditable outputs, not internal claims.
 The CIS Secure-by-Design Assessment Framework lists sample artifacts that product teams should provide, including:
-documented security requirements,
-code scanning reports,
-developer security training evidence,
-vulnerability remediation workflows, and
-structured release assurance documentation .
+1. documented security requirements,
+2. code scanning reports,  See Code Scanning
+3. developer security training evidence,
+4. vulnerability remediation workflows, and
+5. structured release assurance documentation .
 
 Integrating these into sales and product materials transforms SDLC from an internal process into a competitive advantage.
 
@@ -44,7 +46,8 @@ SDLC is now part of the product. Transparency sells.
 ## Purpose
 
 Show PMs and engineering leaders how SSDF isn’t a compliance checkbox — it’s a selling advantage.
-Key Teaching Points
+
+### Key Teaching Points
 SSDF is becoming mandatory across government and critical industries
 Buyers need proof that your engineering process produces secure outcomes
 SSDF maps directly to risk questionnaires and ATO processes
@@ -95,13 +98,15 @@ Data Residency, Segregation & Encryption Models
 Auditability as a Design Requirement
 How to Design Buyer-Friendly Architecture Docs
 Secure Configuration & Hardening as Architectural Requirements
+
 Beyond functionality, regulated buyers evaluate software based on its default security posture.
+
 The CIS Secure-by-Design Guide emphasizes the need for:
-secure configuration baselines,
-hardening guides,
-non-exploitable defaults,
-least-privilege administrative models, and
-disablement of high-risk services by default .
+1. secure configuration baselines,
+2. hardening guides,
+3. non-exploitable defaults,
+4. least-privilege administrative models, and
+5. disablement of high-risk services by default .
 
 These architectural qualities are now prerequisites for procurement approval and should be clearly articulated in architecture documents and customer onboarding packages.
 
