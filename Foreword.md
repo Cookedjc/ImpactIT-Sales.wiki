@@ -8,10 +8,11 @@ Sellable software isn’t just about features, interfaces, or velocity. It’s a
 
 And too often, product teams unintentionally build obstacles that make that bet look risky.
 
-I'm creating this book because I’ve spent years watching brilliant ideas lose deals for preventable reasons: 
-an incomplete SDLC, missing SSDF evidence, unclear deployment requirements, a pricing model procurement couldn’t approve, or a roadmap change that inadvertently triggered a re-audit. I’ve also seen average products win consistently because they were packaged, documented, architected, and priced in ways that made salespeople confident and regulators comfortable.
+This book exists because I’ve witnessed brilliant ideas and valuable software lose deals for preventable reasons:
 
-This book is designed to express ideas to close the gap between "what product teams build" and "what enterprise buyers actually buy".
+an incomplete SDLC, missing SSDF evidence, inflexible deployment requirements, inadequate documentation, a pricing model procurement couldn’t approve, or a miscommunication that triggered a re-audit. I’ve also seen average or less capable products win consistently because they were packaged, documented, architected, and priced in ways that made salespeople confident and regulators comfortable.
+
+This book is designed to express ideas to close the gaps between "what product teams build" and "what enterprise buyers actually buy" and "what software sales people can (or will) sell"
 
 It’s not a book for developers.
 This book is for the **decision-makers** who shape product direction:
