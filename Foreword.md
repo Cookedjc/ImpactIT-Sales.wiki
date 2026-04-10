@@ -1,21 +1,27 @@
-Most books about software development focus on the mechanics of building great products. They explore agile rituals, UX patterns, delivery pipelines, and development practices. But in my career selling complex enterprise solutions — particularly into banking, healthcare, and government agencies.
+Most books about software development focus on the mechanics of building great products. They explore agile rituals, UX patterns, delivery pipelines, and development practices. But in my career selling complex enterprise solutions — particularly into banking, healthcare, and government agencies, these mechanics don't lead to success.
 
-Product teams can be deaf to some realities:
+The reality is great software often is never bought.  Software is:
+* justified 
+* budgeted for 
+* reviewed extensively for fit for purpose 
+* reviewed for policy 
+* tested 
+* and later - adopted.
 
-Great software often is never bought, software is justified, budgeted for, reviewed extensively for fit for purpose, reviewed for policy, tested, and adopted.
+Sellable software isn’t just about features, interfaces, or velocity. It’s about credibility which can't be coded (or not directly). This includes demonstrating and earning trust, and whether a buyer can defend choosing you in front of their CISO, their risk committee, their procurement department, their compliance auditors, and their leadership team. 
+In regulated industries, a buyer or champion isn’t making a purchase they are making a career bet.
 
-Sellable software isn’t just about features, interfaces, or velocity. It’s about credibility which can't be coded (or not directly). It’s about trust. It’s about whether a buyer can defend choosing you in front of their CISO, their risk committee, their procurement department, their compliance auditors, and their leadership team. In regulated industries, a buyer isn’t making a purchase they are making a career bet.
+Too often, product teams unintentionally build obstacles that make that bet look risky.
 
-And too often, product teams unintentionally build obstacles that make that bet look risky.
+This book exists because I’ve first hand watched brilliant solutions and valuable software lose deals for preventable reasons.
 
-This book exists because I’ve witnessed brilliant ideas and valuable software lose deals for preventable reasons:
-
-an incomplete SDLC, missing SSDF evidence, inflexible deployment requirements, inadequate documentation, a pricing model procurement couldn’t approve, or a miscommunication that triggered a re-audit. I’ve also seen average or less capable products win consistently because they were packaged, documented, architected, and priced in ways that made salespeople confident and regulators comfortable.
+(For those with less time to read / TLDR) These are:
+an incomplete or non-demonstratable SDLC, missing SSDF evidence, inflexible deployment requirements, inadequate documentation, a pricing model procurement couldn’t approve, or a miscommunication or hidden feature that triggered a re-audit. Often times less capable products win consistently because they were packaged, documented, architected, and priced in ways that made salespeople confident and regulators comfortable. Sometimes these software solutions come from reliable industry names who have existing relationships with 
 
 This book is designed to express ideas to close the gaps between "what product teams build" and "what enterprise buyers actually buy" and "what software sales people can (or will) sell"
 
-It’s not a book for developers.
-This book is for the **decision-makers** who shape product direction:
+It’s not a book for developers but is developer friendly.
+This book is meant for the **decision-makers and influencers** who shape product direction and influence processes within their teams.
 
 Product Managers - define the what and why
 Engineering Directors - influence architecture and operational rigor
@@ -23,7 +29,7 @@ UX Designers - shape workflows that auditors will scrutinize
 Technical Founders - who must design with revenue, not just innovation, in mind
 Sales and solutions leaders - who need product alignment to win complex accounts
 
-If you are responsible for bringing a product to market in any way this book is for you.
+If you are responsible for bringing a product to market, and selling it successfully this book is for you.
 
 Who Will Benefit Most From This Book
 
@@ -59,6 +65,6 @@ By the end, you’ll know how to:
 
 A Final Thought Before You Begin
 
-If you build software for regulated industries, the rules you must follow aren’t written in any development book. They’re written in the fear, incentives, responsibilities, and constraints of the people you are selling to.
+If you build software for regulated industries, the rules you must follow are both documented and undocumented. The easily found rules are scattered among many regulatory documents and their interpretations. The undocumented rules are written by the fear, incentives, responsibilities, and constraints of the people you are selling to. Your competitors may already know this, others don't. By revealing that your team is proactive you distinguish yourself over other solutions and provide a competitive advantage.
 
-This book is your guide to understanding those rules and using them to build products that customers choose, procurement approves, and sales teams can’t wait to sell.
+This book is meant to be continuously updated and help you to understanding rules and using them to build products that customers choose, procurement approves, and sales teams can’t wait to sell.
