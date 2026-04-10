@@ -4,9 +4,9 @@
 
 ---
 
-# **Part I — Why Products Fail to gain traction in Regulated Industries**
+# **Part I Why Products Fail to gain traction in Regulated Industries**
 
-### *Understanding How Buying Really Works in Banking, Government, Defense, and Healthcare*
+### *Understanding How Buying Really Works in Banking, Government, Defence, and Healthcare*
 
 1. **The Real Reason Enterprise Software Fails: It’s Not the Technology**
 
