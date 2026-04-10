@@ -1,3 +1,5 @@
+# Thanks for reading
+
 Most books about software development focus on the mechanics of building great products. They explore agile rituals, UX patterns, delivery pipelines, and development practices. But in my career selling complex enterprise solutions — particularly into banking, healthcare, and government agencies, these mechanics don't lead to success.
 
 The reality is great software often is never bought.  Software is:
