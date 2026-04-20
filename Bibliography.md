@@ -1,4 +1,4 @@
-🇺🇸 United States (Federal Guidance & Procurement Security)
+United States (Federal Guidance & Procurement Security)
 1. NIST Secure Software Development Framework (SSDF)
 •	Title: Secure Software Development Framework (SSDF) v1.1
 •	Organization: National Institute of Standards and Technology (NIST)
@@ -24,7 +24,7 @@
 •	Focus: Vendor accountability and procurement expectations
 •	PDF: https://www.cisa.gov/sites/default/files/2023-04/Secure-by-Design-and-Default.pdf
 
-🇬🇧 United Kingdom (NCSC & Government Procurement)
+UK United Kingdom (NCSC & Government Procurement)
 6. NCSC Secure Development and Deployment Guidance
 •	Organization: National Cyber Security Centre
 •	Focus: Secure software lifecycle expectations for vendors
@@ -39,7 +39,7 @@
 •	Focus: Procurement principles including security, openness, and lifecycle
 •	PDF: https://www.gov.uk/government/publications/technology-code-of-practice/technology-code-of-practice
 
-🇨🇦 Canada (Treasury Board & Cyber Centre)
+Canada (Treasury Board & Cyber Centre)
 9. IT Security Risk Management: Lifecycle Approach
 •	Organization: Treasury Board of Canada Secretariat
 •	Focus: Integrating security into procurement and system lifecycle
@@ -54,7 +54,7 @@
 •	Focus: Digital services procurement and secure delivery
 •	PDF: https://www.tbs-sct.canada.ca/pol/doc-eng.aspx?id=32603
 
-🇪🇺 European Union (ENISA & Regulatory Frameworks)
+European Union (ENISA & Regulatory Frameworks)
 12. ENISA – Secure Software Development Lifecycle
 •	Organization: European Union Agency for Cybersecurity
 •	Focus: Secure coding and lifecycle guidance for vendors
