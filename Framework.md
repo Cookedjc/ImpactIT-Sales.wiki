@@ -32,9 +32,7 @@
    * Healthcare: HIPAA, HITRUST, FDA cybersecurity expectations
    * Why all of them increasingly demand secure SDLC evidence
 
----
-
-# **Part II — Designing Software for the Regulated Buyer**
+# **Part II Designing Software for the Regulated Buyer**
 
 ### *Making SDLC, SSDF, and Secure Engineering a Competitive Advantage*
 
@@ -75,7 +73,7 @@
 
 ---
 
-# **Part III — Aligning Product with Sales, Procurement, and Risk Teams**
+# **Part III Aligning Product with Sales, Procurement, and Risk Teams**
 
 ### *How to Make Your Product Easy to Sell Inside a Hard-to-Buy World*
 
@@ -104,7 +102,7 @@
 
 ---
 
-# **Part IV — Operationalizing a Sales-Aligned, Compliance-Driven Product Organization**
+# **Part IV Operationalizing a Sales-Aligned, Compliance-Driven Product Organization**
 
 ### *How to Run Engineering and Product in Markets That Demand Perfection*
 
@@ -134,7 +132,7 @@
 
 ---
 
-# **Part V — Case Studies and Tools for Regulated Market Success**
+# **Part V Case Studies and Tools for Regulated Market Success**
 
 19. **Case Studies: Products That Won in Banking, Government, and Healthcare**
 
