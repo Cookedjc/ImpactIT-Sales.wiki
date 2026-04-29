@@ -120,7 +120,20 @@ How to Align Roadmap Releases to Fiscal and Regulatory Cycles
 
 ## Examples
 
-Roadmap risk scoring template
+## Pragmatic Marketing Framework – Secure SDLC & Safe Coding Alignment
+
+| Pragmatic Area | Strategic Question | Example Research Inputs | Execution Outputs |
+|---|---|---|---|
+| Market | Are secure SDLC practices a buying requirement in our target segments? | Bank/vendor questionnaires, regulatory guidance (NIST SSDF, PCI DSS), RFP requirements | Market requirements doc (MRD) with security as a core buying driver |
+| Problems | What problems do buyers face with insecure or undocumented software? | Procurement delays, failed security reviews, audit findings, breach reports | Problem statements tied to risk, compliance, and delayed revenue |
+| Personas | Who owns software security decisions and approvals? | CISO interviews, AppSec leaders, procurement/security teams | Persona profiles with security priorities and approval criteria |
+| Buying Process | How does security influence vendor selection and deal progression? | Vendor onboarding workflows, third-party risk assessments, legal/security reviews | Documented buying journey with security gates and approval checkpoints |
+| Requirements | What security and SDLC capabilities must the product demonstrate? | RFPs, security questionnaires, compliance frameworks | Prioritized requirements (e.g., SBOM, SAST/DAST, threat modeling) |
+| Product | How does the product operationalize secure development and evidence? | Competitive analysis, internal SDLC maturity, customer feedback | Features: reporting dashboards, SBOM export, audit-ready documentation |
+| Positioning | How do we differentiate based on secure SDLC maturity? | Competitor gaps in documentation, delayed approvals, lack of transparency | Positioning: “Procurement-ready, secure-by-design software” |
+| Messaging | How do we communicate security value to both technical and business buyers? | Win/loss analysis, buyer feedback, security objections | Messaging frameworks linking security to risk reduction and speed to approval |
+| Sales Enablement | How do we equip sales to handle security and compliance questions? | Common security objections, MEDDPICC deal reviews, RFP responses | Security answer packs, SDLC artifacts, demo scripts showing compliance |
+| Programs | How do we drive demand using secure SDLC as a differentiator? | Industry trends (DevSecOps, supply chain risk), analyst reports | Campaigns: “PQC readiness,” “Secure software procurement,” webinars, whitepapers |
 “Deal acceleration roadmap” example
 
 ## Takeaways
