@@ -120,6 +120,72 @@ How to Align Roadmap Releases to Fiscal and Regulatory Cycles
 
 ## Examples
 
+# Pragmatic Marketing Framework (with kind permission from https://www.pragmaticinstitute.com/)
+
+## Strategy → Build → Execute
+
+| STRATEGY (Market-Driven) | BUILD (Product) | EXECUTE (Go-To-Market) |
+|---|---|---|
+| Market | Product | Pricing |
+| Problems | Roadmap | Packaging |
+| Personas | Requirements | Positioning |
+| Buying Process | User Experience | Messaging |
+| Market Segmentation |  | Sales Enablement |
+|  |  | Programs (Demand Generation) |
+
+---
+
+## Framework Breakdown
+
+### STRATEGY (Understand the Market)
+Focus: Identify what the market needs before building anything
+
+- **Market**: Size, trends, and dynamics of the opportunity
+- **Problems**: Critical pain points to solve
+- **Personas**: Key buyers and users
+- **Buying Process**: How decisions are made
+- **Market Segmentation**: Target segments to prioritize
+
+---
+
+### BUILD (Create the Product)
+Focus: Translate market needs into a product
+
+- **Product**: Core capabilities and value
+- **Roadmap**: Delivery timeline and priorities
+- **Requirements**: Features derived from market problems
+- **User Experience**: Usability and interaction design
+
+---
+
+### EXECUTE (Bring to Market)
+Focus: Drive revenue and adoption
+
+- **Pricing**: Monetization strategy
+- **Packaging**: Bundling and editions
+- **Positioning**: Differentiation in the market
+- **Messaging**: How value is communicated
+- **Sales Enablement**: Tools and training for sales
+- **Programs**: Marketing campaigns and demand generation
+
+---
+
+## Key Principle
+
+**Products are built based on market problems, not internal ideas.**
+
+Strategy informs Build.  
+Build enables Execution.  
+Execution validates Strategy.
+
+---
+
+## Optional Overlay (Your Use Case: Secure SDLC)
+
+- Strategy: Security requirements from procurement and compliance
+- Build: SDLC capabilities (SAST, SBOM, threat modeling)
+- Execute: Security as a sales differentiator (proof, audit readiness, risk reduction)
+
 ## Pragmatic Marketing Framework – Secure SDLC & Safe Coding Alignment
 
 | Pragmatic Area | Strategic Question | Example Research Inputs | Execution Outputs |
