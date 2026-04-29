@@ -32,9 +32,6 @@ Providing these materials as pre-built sales collateral removes friction and acc
 Sales Enablement Packet Checklist
 Product → Compliance → Messaging Matrix
 
-<html>
-<body>
-<!--StartFragment--><html><head></head><body>
 MEDDPICC Area | Sales Discovery Question | Secure SDLC / Secure Code Evidence to Showcase | Buyer Impact
 -- | -- | -- | --
 Metrics | What measurable risk, audit, deployment, or security outcomes matter most? | Defect escape rate, vulnerability remediation SLA, release frequency, secure code scan pass rate, SBOM/CBOM coverage | Shows reduced risk, faster approvals, fewer security delays
@@ -45,10 +42,6 @@ Paper Process | What documents are required for legal, vendor risk, privacy, and
 Identify Pain | Where do software security, compliance, or release delays create business pain today? | Examples of avoided vulnerabilities, secure release gates, CI/CD controls, patch timelines | Connects product quality to buyer pain
 Champion | Who will advocate internally that this product is safer and easier to approve? | Champion briefing deck with SDLC proof points, risk reduction narrative, customer-ready security answers | Equips the internal sponsor
 Competition | Are competitors being evaluated as lower-risk or easier to approve? | Comparison of secure development maturity, documentation depth, audit readiness, deployment controls | Differentiates beyond features
-
-</body></html><!--EndFragment-->
-</body>
-</html>
 
 ## Takeaways
 
