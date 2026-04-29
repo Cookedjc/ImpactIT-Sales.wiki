@@ -32,6 +32,24 @@ Providing these materials as pre-built sales collateral removes friction and acc
 Sales Enablement Packet Checklist
 Product → Compliance → Messaging Matrix
 
+<html>
+<body>
+<!--StartFragment--><html><head></head><body>
+MEDDPICC Area | Sales Discovery Question | Secure SDLC / Secure Code Evidence to Showcase | Buyer Impact
+-- | -- | -- | --
+Metrics | What measurable risk, audit, deployment, or security outcomes matter most? | Defect escape rate, vulnerability remediation SLA, release frequency, secure code scan pass rate, SBOM/CBOM coverage | Shows reduced risk, faster approvals, fewer security delays
+Economic Buyer | Who owns the budget for reducing software, compliance, or operational risk? | Executive summary of secure-by-design practices, risk reduction dashboard, compliance mapping | Links secure development to business value
+Decision Criteria | What security, compliance, and procurement requirements must vendors satisfy? | Secure SDLC policy, OWASP alignment, threat modeling process, SAST/DAST results, third-party dependency controls | Makes security part of the buying criteria
+Decision Process | What reviews must happen before purchase approval? | Procurement-ready security package: SDLC overview, architecture diagram, penetration test summary, vulnerability management process | Reduces friction with security, risk, and procurement teams
+Paper Process | What documents are required for legal, vendor risk, privacy, and security review? | Security whitepaper, SOC 2/ISO evidence, data flow diagrams, SBOM, secure coding standards, incident response process | Helps the deal move through vendor onboarding
+Identify Pain | Where do software security, compliance, or release delays create business pain today? | Examples of avoided vulnerabilities, secure release gates, CI/CD controls, patch timelines | Connects product quality to buyer pain
+Champion | Who will advocate internally that this product is safer and easier to approve? | Champion briefing deck with SDLC proof points, risk reduction narrative, customer-ready security answers | Equips the internal sponsor
+Competition | Are competitors being evaluated as lower-risk or easier to approve? | Comparison of secure development maturity, documentation depth, audit readiness, deployment controls | Differentiates beyond features
+
+</body></html><!--EndFragment-->
+</body>
+</html>
+
 ## Takeaways
 
 If Sales has nothing to defend you with, you won’t win.
