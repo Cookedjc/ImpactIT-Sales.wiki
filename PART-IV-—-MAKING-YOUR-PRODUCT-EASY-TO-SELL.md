@@ -75,7 +75,21 @@ Mapping Product Practices to Recognized Security Frameworks
 
 ## Examples
 
-Sample vendor questionnaire
+## Vendor Security Questionnaire (Excerpt) – SDLC & Secure Coding
+
+| Section | Question | Evidence Requested |
+|---|---|---|
+| SDLC Governance | Do you maintain a documented Secure SDLC aligned to standards (NIST, OWASP, ISO)? | SDLC policy, framework mapping, last review date |
+| Secure Design | Are security requirements and threat modeling included in design? | Threat models, architecture reviews, misuse cases |
+| Secure Coding | Are secure coding standards enforced and developers trained? | Coding standards, training records, code review checklist |
+| Code Analysis | Do you perform SAST, DAST, and SCA? | Tool outputs, scan reports, dependency tracking |
+| Vulnerability Mgmt | What are your remediation SLAs by severity? | Vulnerability policy, SLA table, tracking reports |
+| CI/CD Security | Are security checks embedded in CI/CD pipelines? | Pipeline diagrams, build policies, secrets management approach |
+| Testing | Do you conduct security testing and penetration testing? | Test plans, pentest summaries, defect tracking |
+| SBOM | Do you produce and maintain an SBOM? | SBOM sample (CycloneDX/SPDX), update frequency |
+| Release Mgmt | How are secure releases and patches managed? | Release process, patch timelines, emergency patch policy |
+| Incident Response | Do you have a vulnerability disclosure and incident response process? | IR plan, disclosure policy, notification timelines |
+| Evidence Package | Can you provide security documentation for procurement review? | SDLC docs, test reports, SBOM, training materials |
 Risk scoring model diagram
 
 ## Takeaways
