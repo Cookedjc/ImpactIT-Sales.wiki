@@ -25,6 +25,7 @@ United States (Federal Guidance & Procurement Security)
 •	PDF: https://www.cisa.gov/sites/default/files/2023-04/Secure-by-Design-and-Default.pdf
 
 UK United Kingdom (NCSC & Government Procurement)
+
 6. NCSC Secure Development and Deployment Guidance
 •	Organization: National Cyber Security Centre
 •	Focus: Secure software lifecycle expectations for vendors
@@ -40,6 +41,7 @@ UK United Kingdom (NCSC & Government Procurement)
 •	PDF: https://www.gov.uk/government/publications/technology-code-of-practice/technology-code-of-practice
 
 Canada (Treasury Board & Cyber Centre)
+
 9. IT Security Risk Management: Lifecycle Approach
 •	Organization: Treasury Board of Canada Secretariat
 •	Focus: Integrating security into procurement and system lifecycle
@@ -55,6 +57,7 @@ Canada (Treasury Board & Cyber Centre)
 •	PDF: https://www.tbs-sct.canada.ca/pol/doc-eng.aspx?id=32603
 
 European Union (ENISA & Regulatory Frameworks)
+
 12. ENISA – Secure Software Development Lifecycle
 •	Organization: European Union Agency for Cybersecurity
 •	Focus: Secure coding and lifecycle guidance for vendors
@@ -73,6 +76,7 @@ European Union (ENISA & Regulatory Frameworks)
 •	PDF: https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX:32022R2554
 
 Cross-Jurisdiction / Highly Relevant
+
 16. OWASP SAMM (Software Assurance Maturity Model)
 •	Organization: OWASP Foundation
 •	Focus: Benchmark for secure development maturity used in procurement
