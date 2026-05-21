@@ -30,7 +30,7 @@ Automated evidence pipeline diagram
 
 Security supports velocity when built into culture.
 
-# 19. The Revenue-Driven Product Operating Model# 
+# 19. The Revenue-Driven Product Operating Model 
 
 ## Purpose
 Create a repeatable operating model where product decisions directly influence revenue outcomes.
